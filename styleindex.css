@@ -162,6 +162,191 @@ html {
     transform: scale(1.05);
 }
 
+/*--How it works--*/
+
+
+.text_hiv{
+    margin-left: 100px;
+}
+
+.grid_hiv{
+    display: grid;
+    grid-template-columns:  repeat(3, 1fr);
+    padding-left: 20px;
+}
+
+.grid_hiv img {
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.grid_hiv img:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+/*-Workshops-*/
+
+
+
+
+
+.work-text{
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 70px;
+}
+
+.work-cards{
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin-left: 5%;
+}
+
+.work-cards img {
+    flex: 0 0 590px;
+    width: 390px;
+    height: 590px;
+}
+
+.work-cards img:hover {
+    transform: scale(1.05);
+}
+
+.work-cards .minicards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.work-cards .minicards img{
+    flex: 0 0 90px;
+    width: 90px;
+    height: 90px;
+}
+
+.work-cards .minicards img:hover {
+    transform: scale(1.30);
+}
+
+.work-cards .difficulty {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.work-cards .levels{
+    display: flex;
+    gap: 4px;
+}
+
+.work-cards .level {
+    width: 25px;
+    height: 6px;
+    background: #ddd;
+    border-radius: 5px;
+}
+
+.work-cards .level.active{
+    background:  rgb(84, 42, 13);
+}
+
+.work-cards .difficulty-name {
+    font-size: 14px;
+}
+
+.work-cards button{
+    margin-top: 20px;
+    margin-left: 2%;
+    background-color: rgb(251, 239, 198);
+    color: rgb(84, 42, 13);
+    border: 2px solid rgb(130, 88, 60);
+    border-radius: 10px;
+    padding: 10px 30px;
+}
+
+.work-cards button:hover {
+    transform: scale(1.05);
+}
+
+/*--Inspiration--*/
+
+.ins-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    margin: 20px 20px 30px;
+}
+
+.ins-grid img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.ins-grid img:hover {
+    transform: scale(1.05);
+}
+
+.ins-lasttext{
+    margin-bottom: 3%;
+}
+
+
+
+
+/*--Contact--*/
+
+
+.contact-text{
+    margin: 40px;
+}
+
+.joinus{
+    margin: 70px;
+}
+
+.joinus input{
+    background-color: rgb(251, 239, 198);
+    color: rgb(84, 42, 13);
+    border: 2px solid rgb(130, 88, 60);
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+.joinus input:hover{
+    background-color: rgb(130, 88, 60);
+}
+
+.joinus button{
+    margin-top: 20px;
+    margin-left: 2%;
+    background-color: rgb(251, 239, 198);
+    color: rgb(84, 42, 13);
+    border: 2px solid rgb(130, 88, 60);
+    border-radius: 10px;
+    padding: 10px 30px;
+}
+
+.joinus button:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+/*--Footer--*/
+
 .down{
     width: 100%;
     background-color: #356B83;
