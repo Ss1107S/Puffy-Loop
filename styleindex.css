@@ -1,9 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');
+
 body{
     margin: 0px;
     padding: 0px;
-    font-family: sans-serif;
+    font-family: 'Nunito', sans-serif;
     font-size: 15px;
-    color: rgb(84, 42, 13);
+    color: #356B83;
     background-color: rgb(251, 239, 198);
 }
 
@@ -19,17 +21,37 @@ body{
 
 .list li:not(.logo){
     padding: 0 2em;
-    background-color: rgb(130, 88, 60);
+    background-color: #356B83;
     border-radius: 10px;
     margin: 20px;
 }
 
 .list li:not(.logo):hover{
     background-color: rgb(251, 239, 198);
+    color: #356B83;
 }
 
+header,
+header .list,
+.list li,
+.headertext{   
+    font-family: 'Comfortaa', sans-serif;
+}
+.headertext {
+    font-family: 'Comfortaa', sans-serif;
+    font-weight: 700;
+}
+
+.list li {
+    font-family: 'Comfortaa', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+
+
 header .list {
-    background-color:rgb(130, 88, 60);
+    background-color:#356B83;
     padding: 0 2em;
     height: 100px;
     align-items: center;
@@ -48,9 +70,14 @@ header img, a{
 a {
     line-height: 30px;
     text-decoration: none;
-    color: rgb(84, 42, 13);
+    color: rgb(251, 239, 198);
     padding: 2px 5px;
 }
+
+a:hover{
+    color: #356B83;
+}
+
 
 header{
     position: sticky;
@@ -97,7 +124,7 @@ html {
 }
 
 .secondtext{
-    color: rgb(84, 42, 13);
+    color: #356B83;
     padding: 20px;
     font-size: 200%;
     margin-left: 50px;
@@ -116,7 +143,6 @@ html {
 }
 
 .flex img{
-    border-radius: 10px;
     flex: 0 0 300px;
     width: 225px;
     height: 300px;
@@ -125,12 +151,12 @@ html {
 }
 
 .flex img:hover {
-    transform: scale(1.15);
+    transform: scale(1.05);
 }
 
 .down{
     width: 100%;
-    background-color: rgb(130, 88, 60);
+    background-color: #356B83;
     height: 100px;
     justify-content: space-around;
     display: flex;
