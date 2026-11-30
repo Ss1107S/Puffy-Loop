@@ -19,7 +19,7 @@ body{
     height: 50px;
 }
 
-.list li:not(.logo){
+.list li{
     padding: 0 2em;
     background-color: #356B83;
     border-radius: 10px;
@@ -28,7 +28,10 @@ body{
 
 .list li:not(.logo):hover{
     background-color: rgb(251, 239, 198);
-    color: #356B83;
+}
+
+.list li .logo h2{
+    color: rgb(251, 239, 198)
 }
 
 header,
@@ -48,8 +51,6 @@ header .list,
     font-size: 16px;
 }
 
-
-
 header .list {
     background-color:#356B83;
     padding: 0 2em;
@@ -57,13 +58,6 @@ header .list {
     align-items: center;
 }
 
-header .logo{
-    padding: 10px;
-    width: 50px;
-    margin: 10px;
-}
-
-header img,
 header a{
     border-radius: 5px;
 }
@@ -78,7 +72,6 @@ a {
 a:hover{
     color: #356B83;
 }
-
 
 header{
     position: sticky;
@@ -103,8 +96,34 @@ html {
 .headertext{
     position: relative;
     color: rgb(251, 239, 198);
-    padding: 50px;
+    padding: 50px 80px;
     font-size: 320%;
+}
+
+.text-down{
+    padding-top: 50px;
+    padding-left: 300px;
+}
+
+.text-down {
+    opacity: 0;
+    transform: translateY(50px);
+    filter: blur(10px);
+    animation: slideUp 1.2s ease-out forwards;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+        filter: blur(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
 }
 
 .mainimg {
@@ -121,13 +140,13 @@ html {
     display: flex;
     flex-direction: column;
     position: relative;
-    margin-top: 5%;
-    color: rgb(130, 88, 60);
+    margin-top: 2%;
+   color: rgb(130, 88, 60);
 }
 
 .firsttext{
     color: #356B83;  
-    padding: 0px 30px 0 30px ;
+    padding: 0px 80px 0 80px ;
     font-size: 200%;
 }
 
@@ -137,6 +156,67 @@ html {
     font-size: 200%;
     margin-left: 50px;
     margin-right: 50px;
+}
+.pre-work {
+    position: relative;
+    width: 100%;
+    height: 600px;
+}
+
+.pre-work img {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.pre-work img:first-child {
+    left: 0;
+}
+
+.pre-work img:nth-child(2) {
+    left: 50%;
+}
+
+.pre-button {
+    position: absolute;
+    z-index: 10;
+}
+
+.pre-button button {
+    position: relative;
+    border-radius: 10px;
+    background: #356B83;
+    border: 2px solid #356B83;
+    padding: 10px 30px;
+    font-size: 24px;
+    
+}
+.pre-button {
+    position: absolute;
+    bottom: 30px;
+    width: 100%;
+    z-index: 10;
+}
+
+.pre-first {
+    position: absolute;
+    left: 25%;
+    transform: translateX(-50%);
+}
+
+.pre-second {
+    position: absolute;
+    left: 55%;
+    transform: translateX(-50%);
+}
+
+.pre-button button:hover{
+    background-color: transparent;
+}
+.pre-button a:hover{
+    color: rgb(251, 239, 198);
 }
 
 .flex{
@@ -162,9 +242,62 @@ html {
     transform: scale(1.05);
 }
 
+
+
+
+
+.stayimg {
+    position: absolute;
+   
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.stay-form{
+    position: relative;
+    color:  rgb(130, 88, 60);
+    padding: 50px 80px;
+    font-size: 180%;
+}
+
+
+
+
+/*--
+.community{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-left: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-right: 20px;
+}
+
+
+.comimg {
+    flex: 0 0 50%;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.comimg-text{
+    position: relative;
+    color: rgb(130, 88, 60);
+    padding: 50px 80px;
+    font-size: 220%;
+}
+--*/
+
+
 /*--How it works--*/
-
-
 .text_hiv{
     margin-left: 100px;
 }
@@ -185,14 +318,7 @@ html {
 }
 
 
-
-
 /*-Workshops-*/
-
-
-
-
-
 .work-text{
     margin-left: 100px;
     margin-right: 100px;
@@ -274,8 +400,8 @@ html {
     transform: scale(1.05);
 }
 
-/*--Inspiration--*/
 
+/*--Inspiration--*/
 .ins-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -300,11 +426,7 @@ html {
 }
 
 
-
-
 /*--Contact--*/
-
-
 .contact-text{
     margin: 40px;
 }
@@ -340,13 +462,7 @@ html {
 }
 
 
-
-
-
-
-
 /*--Footer--*/
-
 .down{
     width: 100%;
     background-color: #356B83;
