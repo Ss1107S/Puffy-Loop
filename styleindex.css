@@ -157,6 +157,13 @@ html {
     margin-left: 50px;
     margin-right: 50px;
 }
+
+.why{
+    color: rgb(130, 88, 60);
+    padding-left: 200px;
+    
+}
+
 .pre-work {
     position: relative;
     width: 100%;
@@ -242,16 +249,11 @@ html {
     transform: scale(1.05);
 }
 
-
-
-
-
 .stayimg {
     position: absolute;
-   
     left: 0;
     width: 100%;
-    height: 100%;
+    height: 80%;
     object-fit: cover;
     z-index: 0;
 }
@@ -259,43 +261,208 @@ html {
 .stay-form{
     position: relative;
     color:  rgb(130, 88, 60);
-    padding: 50px 80px;
+    padding: 30px 180px;
     font-size: 180%;
+    margin-bottom: 50px;
 }
 
-
-
-
-/*--
-.community{
+.stay-form .text1{
     display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    gap: 8px;
-    margin-left: 0;
-    overflow-x: auto;
-    overflow-y: hidden;
-    padding-right: 20px;
+    align-items: center;
+    justify-content: flex-start;
+    color: #356B83;
 }
 
-
-.comimg {
-    flex: 0 0 50%;
-    left: 0;
-    width: 50%;
-    height: 100%;
-    object-fit: cover;
-    z-index: 0;
-}
-
-.comimg-text{
-    position: relative;
-    color: rgb(130, 88, 60);
-    padding: 50px 80px;
+.stay-form h2{
+    margin-left: 350px;
     font-size: 220%;
 }
---*/
 
+.stay-form input{
+    margin-left: 400px;
+    padding: 15px 20px;
+    background-color: rgb(251, 239, 198);
+    border: none;
+    border-radius: 10px;
+    color: #356B83;
+}
+
+.stay-form .terms{
+    margin-right: 200px;
+    font-size: 80%;
+}
+
+.stay-form button{
+    margin-left: 780px;
+    padding: 12px 50px;
+    background-color: rgb(251, 239, 198);
+    border: none;
+    border-radius: 10px;
+    color: #356B83;
+    font-size: 80%;
+    cursor: pointer;
+}
+.stay-form button {
+    opacity: 0;
+    transform: translateY(50px);
+    filter: blur(10px);
+
+    animation: slideUp 1.2s ease-out forwards;
+    animation-timeline: view();
+    animation-range: entry 0% entry 50%;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+        filter: blur(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+    
+.stay-form button {
+    opacity: 0;
+    transform: translateY(50px);
+    filter: blur(10px);
+
+    animation: slideUp 1.2s ease-out forwards;
+    animation-timeline: view();
+    animation-range: entry 0% entry 50%;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+        filter: blur(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* -- Community -- */
+
+.community {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    overflow: hidden;
+}
+
+.comimg {
+    margin: 80px 0 70px 50px;
+    width: 50%;
+    flex: 0 0 50%;
+}
+
+.comimg img {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.comimg-text {
+    width: 50%;
+    box-sizing: border-box;
+    padding: 50px 60px;
+    color: #356B83;
+    font-size: 120%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.testimonial-slider input {
+    display: none;
+}
+
+.testimonial {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+#review1:checked ~ .testimonial1 {
+    display: block;
+}
+
+#review2:checked ~ .testimonial2 {
+    display: block;
+}
+
+#review3:checked ~ .testimonial3 {
+    display: block;
+}
+
+.testimonial .author {
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+.testimonial p {
+    line-height: 1.6;
+}
+
+.slider-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.arrow {
+    display: none;
+    color: #356B83;
+    font-size: 40px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 5px 12px;
+    transition: transform 0.3s ease;
+}
+
+.arrow:hover {
+    transform: scale(1.2);
+    color: #254F63;
+}
+
+#review1:checked ~ .slider-buttons .prev1,
+#review1:checked ~ .slider-buttons .next1 {
+    display: inline-block;
+}
+
+#review2:checked ~ .slider-buttons .prev2,
+#review2:checked ~ .slider-buttons .next2 {
+    display: inline-block;
+}
+
+#review3:checked ~ .slider-buttons .prev3,
+#review3:checked ~ .slider-buttons .next3 {
+    display: inline-block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 /*--How it works--*/
 .text_hiv{
