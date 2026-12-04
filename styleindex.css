@@ -260,7 +260,7 @@ html {
 
 .stay-form{
     position: relative;
-    color:  rgb(130, 88, 60);
+    color:  #356B83;
     padding: 30px 180px;
     font-size: 180%;
     margin-bottom: 50px;
@@ -386,8 +386,13 @@ html {
     justify-content: center;
 }
 
+.testimonial-slider{
+    color: rgb(130, 88, 60);
+}
+
 .testimonial-slider input {
     display: none;
+    color: rgb(130, 88, 60);
 }
 
 .testimonial {
