@@ -466,12 +466,26 @@ html {
 }
 
 /*--How it works--*/
-.text-hiv{
-    margin-left: 100px;
+.text-hiv h1,
+.text-hiv h3{
+    margin-left: 40%;
 }
 
-.fleximg img {
+.text-hiv h2{
+    margin-left: 32%;
+}
+
+.fleximg img{
     border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.fleximg img:hover {
+    transform: scale(1.03);
+}
+.text-hiv h2{
+    color: rgb(130, 88, 60)
+
 }
 
 .fleximg p{
@@ -481,6 +495,7 @@ html {
 .flex-hiv img:hover {
     transform: scale(1.05);
 }
+
 .flex1{
     display: flex;
     flex-direction: row;
@@ -543,12 +558,215 @@ html {
 .flex2-text {
     width: 50%;
     box-sizing: border-box;
+    padding: 0px 120px;
+    color: #356B83;
+    font-size: 120%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.flex3{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+.flex3-img{
+    margin: 0 0 0 100px;
+    width: 50%;
+    flex: 0 0 50%;
+}
+
+.flex3-img img {
+    width: 100%;
+    min-height: 250px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.flex3-text {
+    width: 50%;
+    box-sizing: border-box;
     padding: 0px 60px;
     color: #356B83;
     font-size: 120%;
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
+
+.flex4{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+.flex4-img{
+    width: 40%;
+    flex: 0 0 40%;
+}
+
+.flex4-img img {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.flex4-text {
+    width: 50%;
+    box-sizing: border-box;
+    padding: 0px 20px;
+    color: #356B83;
+    font-size: 120%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.flex5{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    overflow: hidden;
+}
+
+.flex5-img{
+    margin: 30px 0 0 50px;
+    width: 50%;
+    flex: 0 0 50%;
+}
+
+.flex5-img img {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.flex5-text {
+    width: 50%;
+    box-sizing: border-box;
+    padding: 0px 60px;
+    color: #356B83;
+    font-size: 120%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.flex6{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+.flex6-img{
+    width: 40%;
+    flex: 0 0 40%;
+}
+
+.flex6-img img {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.flex6-text {
+    width: 50%;
+    box-sizing: border-box;
+    padding: 0px 20px;
+    color: #356B83;
+    font-size: 120%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.flex7{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: stretch;
+    gap: 0;
+    overflow: hidden;
+}
+
+.flex7-img{
+    margin: 30px 50px 0 0;
+    width: 50%;
+    flex: 0 0 50%;
+}
+
+.flex7-img img {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.flex7-text {
+    width: 50%;
+    box-sizing: border-box;
+    padding: 0px 60px;
+    color: #356B83;
+    font-size: 120%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.flex8{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: stretch;
+    overflow: hidden;
+}
+
+.flex8-text {
+    width: 100%;
+    box-sizing: border-box;
+    color: #356B83;
+    font-size: 120%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 40%;
+}
+
+.flex8-img{
+    width: 100%;
+    flex: 0 0 100%;
+}
+
+.flex8-img img {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
 }
 
 
