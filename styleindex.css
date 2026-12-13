@@ -552,7 +552,6 @@ html {
     min-height: 500px;
     object-fit: cover;
     display: block;
-    padding-right: 70px;
 }
 
 .flex2-text {
