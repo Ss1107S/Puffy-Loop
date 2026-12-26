@@ -767,6 +767,48 @@ html {
     display: block;
 }
 
+.how-work {
+    background-color: rgb(251, 239, 198);
+    padding: 45px 40px;
+    text-align: center;
+    color: #356B83;
+}
+
+.how-work h2 {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 220%;
+    margin-bottom: 45px;
+    color: #356B83;
+}
+
+.how-work .book-benefits {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.how-work .benefit {
+    flex: 1;
+    color: #356B83;
+}
+
+.how-work .benefit i {
+    display: block;
+    font-size: 36px;
+    color: #356B83;
+    margin-bottom: 15px;
+}
+
+.how-work .benefit h3 {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 110%;
+}
+
+.how-work .benefit p {
+    color: rgb(130, 88, 60);
+    line-height: 1.6;
+}
 
 /*-Workshops-*/
 .workimg {
@@ -938,6 +980,17 @@ html {
 
 
 /*--Inspiration--*/
+
+.inspiration h1{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.inspiration h3{
+    margin-right: 3%;
+    margin-left: 3%;
+}
+
 .ins-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
