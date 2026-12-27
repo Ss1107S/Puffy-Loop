@@ -75,9 +75,13 @@ The primary purpose of PUFFY LOOP is educational: to strengthen practical front-
 Particular attention was given to:
 
 **CSS Flexbox:** creating flexible layouts for navigation elements, image galleries, instructional panels, and workshop cards.
+
 **CSS Grid:** organizing image galleries and experimenting with different grid-based compositions.
+
 **Image Presentation:** exploring multiple approaches to displaying visual content, including horizontal scrolling galleries, image collections, and card-based layouts.
+
 **CSS Animations and Transitions:** implementing visual effects to enhance image presentation and interactive elements.
+
 **UI Composition:** developing a consistent visual structure across multiple website pages.
 
 The extensive use of images and different gallery configurations was intentional, serving as a practical way to explore and improve proficiency in Flexbox and Grid.
